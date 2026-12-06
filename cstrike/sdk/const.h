@@ -1,0 +1,333 @@
+#pragma once
+
+/* This file is part of Asphyxia by maecry, licensed under the MIT license:
+*
+* MIT License
+*
+* Copyright(c) 2023 maecry
+*
+* Permission is hereby granted, free of charge, to any person obtaining a copy
+* of this software and associated documentation files(the "Software"), to deal
+* in the Software without restriction, including without limitation the rights
+* to use, copy, modify, merge, publish, distribute, sublicense, and /or sell
+* copies of the Software, and to permit persons to whom the Software is
+* furnished to do so, subject to the following conditions:
+*
+* The above copyright notice and this permission notice shall be included in all
+* copies or substantial portions of the Software.
+*
+* THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+* SOFTWARE.
+*/
+
+// @source: master/game/shared/cstrike15/gametypes.h
+#pragma region valve_gametypes
+
+enum EGameType : int
+{
+	GAMETYPE_UNKNOWN = -1,
+	GAMETYPE_CLASSIC,
+	GAMETYPE_GUNGAME,
+	GAMETYPE_TRAINING,
+	GAMETYPE_CUSTOM,
+	GAMETYPE_COOPERATIVE,
+	GAMETYPE_SKIRMISH,
+	GAMETYPE_FREEFORALL
+};
+
+enum EGameMode : int
+{
+	GAMEMODE_UNKNOWN = -1,
+
+	// GAMETYPE_CLASSIC
+	GAMEMODE_CLASSIC_CASUAL = 0,
+	GAMEMODE_CLASSIC_COMPETITIVE,
+	GAMEMODE_CLASSIC_SCRIM_COMPETITIVE2V2,
+	GAMEMODE_CLASSIC_SCRIM_COMPETITIVE5V5,
+
+	// GAMETYPE_GUNGAME
+	GAMEMODE_GUNGAME_PROGRESSIVE = 0,
+	GAMEMODE_GUNGAME_BOMB,
+	GAMEMODE_GUNGAME_DEATHMATCH,
+
+	// GAMETYPE_TRAINING
+	GAMEMODE_TRAINING_DEFAULT = 0,
+
+	// GAMETYPE_CUSTOM
+	GAMEMODE_CUSTOM_DEFAULT = 0,
+
+	// GAMETYPE_COOPERATIVE
+	GAMEMODE_COOPERATIVE_DEFAULT = 0,
+	GAMEMODE_COOPERATIVE_MISSION,
+
+	// GAMETYPE_SKIRMISH
+	GAMEMODE_SKIRMISH_DEFAULT = 0,
+
+	// GAMETYPE_FREEFORALL
+	GAMEMODE_FREEFORALL_SURVIVAL = 0
+};
+
+#pragma endregion
+
+enum ELifeState : int
+{
+	LIFE_ALIVE = 0,
+	LIFE_DYING,
+	LIFE_DEAD,
+	LIFE_RESPAWNABLE,
+	LIFE_DISCARDBODY
+};
+
+enum EFlags : int
+{
+	FL_ONGROUND = (1 << 0), // entity is at rest / on the ground
+	FL_DUCKING = (1 << 1), // player is fully crouched/uncrouched
+	FL_ANIMDUCKING = (1 << 2), // player is in the process of crouching or uncrouching but could be in transition
+	FL_WATERJUMP = (1 << 3), // player is jumping out of water
+	FL_ONTRAIN = (1 << 4), // player is controlling a train, so movement commands should be ignored on client during prediction
+	FL_INRAIN = (1 << 5), // entity is standing in rain
+	FL_FROZEN = (1 << 6), // player is frozen for 3rd-person camera
+	FL_ATCONTROLS = (1 << 7), // player can't move, but keeps key inputs for controlling another entity
+	FL_CLIENT = (1 << 8), // entity is a client (player)
+	FL_FAKECLIENT = (1 << 9), // entity is a fake client, simulated server side; don't send network messages to them
+	FL_INWATER = (1 << 10), // entity is in water
+	FL_FLY = (1 << 11),
+	FL_SWIM = (1 << 12),
+	FL_CONVEYOR = (1 << 13),
+	FL_NPC = (1 << 14),
+	FL_GODMODE = (1 << 15),
+	FL_NOTARGET = (1 << 16),
+	FL_AIMTARGET = (1 << 17),
+	FL_PARTIALGROUND = (1 << 18), // entity is standing on a place where not all corners are valid
+	FL_STATICPROP = (1 << 19), // entity is a static property
+	FL_GRAPHED = (1 << 20),
+	FL_GRENADE = (1 << 21),
+	FL_STEPMOVEMENT = (1 << 22),
+	FL_DONTTOUCH = (1 << 23),
+	FL_BASEVELOCITY = (1 << 24), // entity have applied base velocity this frame
+	FL_WORLDBRUSH = (1 << 25), // entity is not moveable/removeable brush (part of the world, but represented as an entity for transparency or something)
+	FL_OBJECT = (1 << 26),
+	FL_KILLME = (1 << 27), // entity is marked for death and will be freed by the game
+	FL_ONFIRE = (1 << 28),
+	FL_DISSOLVING = (1 << 29),
+	FL_TRANSRAGDOLL = (1 << 30), // entity is turning into client-side ragdoll
+	FL_UNBLOCKABLE_BY_PLAYER = (1 << 31)
+};
+
+enum EEFlags : int
+{
+	EFL_KILLME = (1 << 0),
+	EFL_DORMANT = (1 << 1),
+	EFL_NOCLIP_ACTIVE = (1 << 2),
+	EFL_SETTING_UP_BONES = (1 << 3),
+	EFL_KEEP_ON_RECREATE_ENTITIES = (1 << 4),
+	EFL_DIRTY_SHADOWUPDATE = (1 << 5),
+	EFL_NOTIFY = (1 << 6),
+	EFL_FORCE_CHECK_TRANSMIT = (1 << 7),
+	EFL_BOT_FROZEN = (1 << 8),
+	EFL_SERVER_ONLY = (1 << 9),
+	EFL_NO_AUTO_EDICT_ATTACH = (1 << 10),
+	EFL_DIRTY_ABSTRANSFORM = (1 << 11),
+	EFL_DIRTY_ABSVELOCITY = (1 << 12),
+	EFL_DIRTY_ABSANGVELOCITY = (1 << 13),
+	EFL_DIRTY_SURROUNDING_COLLISION_BOUNDS = (1 << 14),
+	EFL_DIRTY_SPATIAL_PARTITION = (1 << 15),
+	EFL_HAS_PLAYER_CHILD = (1 << 16),
+	EFL_IN_SKYBOX = (1 << 17),
+	EFL_USE_PARTITION_WHEN_NOT_SOLID = (1 << 18),
+	EFL_TOUCHING_FLUID = (1 << 19),
+	EFL_IS_BEING_LIFTED_BY_BARNACLE = (1 << 20),
+	EFL_NO_ROTORWASH_PUSH = (1 << 21),
+	EFL_NO_THINK_FUNCTION = (1 << 22),
+	EFL_NO_GAME_PHYSICS_SIMULATION = (1 << 23),
+	EFL_CHECK_UNTOUCH = (1 << 24),
+	EFL_DONTBLOCKLOS = (1 << 25),
+	EFL_DONTWALKON = (1 << 26),
+	EFL_NO_DISSOLVE = (1 << 27),
+	EFL_NO_MEGAPHYSCANNON_RAGDOLL = (1 << 28),
+	EFL_NO_WATER_VELOCITY_CHANGE = (1 << 29),
+	EFL_NO_PHYSCANNON_INTERACTION = (1 << 30),
+	EFL_NO_DAMAGE_FORCES = (1 << 31)
+};
+
+enum EMoveType : std::uint8_t
+{
+	MOVETYPE_NONE = 0,
+	MOVETYPE_OBSOLETE,
+	MOVETYPE_WALK,
+	MOVETYPE_FLY,
+	MOVETYPE_FLYGRAVITY,
+	MOVETYPE_VPHYSICS,
+	MOVETYPE_PUSH,
+	MOVETYPE_NOCLIP,
+	MOVETYPE_OBSERVER,
+	MOVETYPE_LADDER,
+	MOVETYPE_CUSTOM,
+	MOVETYPE_LAST,
+	MOVETYPE_INVALID,
+	MOVETYPE_MAX_BITS = 5
+};
+
+// identifies how submerged in water a player is
+enum : int
+{
+	WL_NOTINWATER = 0,
+	WL_FEET,
+	WL_WAIST,
+	WL_EYES
+};
+
+enum ETeamID : int
+{
+	TEAM_UNK,
+	TEAM_SPECTATOR,
+	TEAM_TT,
+	TEAM_CT
+};
+
+using ItemDefinitionIndex_t = std::uint16_t;
+enum EItemDefinitionIndexes : ItemDefinitionIndex_t
+{
+	WEAPON_DEAGLE = 1,
+	WEAPON_DUAL_BERETTAS = 2,
+	WEAPON_FIVE_SEVEN = 3,
+	WEAPON_GLOCK = 4,
+	WEAPON_AK47 = 7,
+	WEAPON_AUG = 8,
+	WEAPON_AWP = 9,
+	WEAPON_FAMAS = 10,
+	WEAPON_G3SG1 = 11,
+	WEAPON_GALIL = 13,
+	WEAPON_M249 = 14,
+	WEAPON_M4A4 = 16,
+	WEAPON_MAC10 = 17,
+	WEAPON_P90 = 19,
+	WEAPON_UMP = 24,
+	WEAPON_MP5SD = 23,
+	WEAPON_XM1024 = 25,
+	WEAPON_BIZON = 26,
+	WEAPON_MAG7 = 27,
+	WEAPON_NEGEV = 28,
+	WEAPON_SAWEDOFF = 29,
+	WEAPON_TEC9 = 30,
+	WEAPON_TASER = 31,
+	WEAPON_HKP2000 = 32,
+	WEAPON_MP7 = 33,
+	WEAPON_MP9 = 34,
+	WEAPON_NOVA = 35,
+	WEAPON_P250 = 36,
+	WEAPON_SCAR20 = 38,
+	WEAPON_SG553 = 39,
+	WEAPON_SSG08 = 40,
+	WEAPON_KNIFE = 42,
+	WEAPON_FLASHBANG = 43,
+	WEAPON_HEGRENADE = 44,
+	WEAPON_SMOKE = 45,
+	WEAPON_MOLOTOV = 46,
+	WEAPON_DECOY = 47,
+	WEAPON_INCDENDIARY = 48,
+	WEAPON_C4 = 49,
+	WEAPON_HEALTHSHOT = 57,
+	WEAPON_KNIFE_T = 59,
+	WEAPON_M4A1_S = 60,
+	WEAPON_USP_S = 61,
+	WEAPON_CZ75 = 63,
+	WEAPON_REVOLVER = 64,
+	WEAPON_BAYONET = 500,
+	WEAPON_KNIFECSS = 503,
+	WEAPON_KNIFEFLIP = 505,
+	WEAPON_KNIFEGUT = 506,
+	WEAPON_KNIFEKARAMBIT = 507,
+	WEAPON_KNIFEM9BAYONET = 508,
+	WEAPON_KNIFETACTICAL = 509,
+	WEAPON_KNIFEFALCHION = 512,
+	WEAPON_KNIFESURVIVALBOWIE = 514,
+	WEAPON_KNIFEBUTTERFLY = 515,
+	WEAPON_KNIFEPUSH = 516,
+	WEAPON_KNIFECORD = 517,
+	WEAPON_KNIFECANIS = 518,
+	WEAPON_KNIFEURSUS = 519,
+	WEAPON_KNIFEGYPSYJACKKNIFE = 520,
+	WEAPON_KNIFEOUTDOOR = 521,
+	WEAPON_KNIFESTILETTO = 522,
+	WEAPON_KNIFEWIDOWMAKER = 523,
+	WEAPON_KNIFESKELETON = 525,
+	WEAPON_KNIFEKUKRI = 526,
+};
+
+enum EWeaponType : std::uint32_t
+{
+	WEAPONTYPE_KNIFE = 0x0,
+	WEAPONTYPE_PISTOL = 0x1,
+	WEAPONTYPE_SUBMACHINEGUN = 0x2,
+	WEAPONTYPE_RIFLE = 0x3,
+	WEAPONTYPE_SHOTGUN = 0x4,
+	WEAPONTYPE_SNIPER_RIFLE = 0x5,
+	WEAPONTYPE_MACHINEGUN = 0x6,
+	WEAPONTYPE_C4 = 0x7,
+	WEAPONTYPE_TASER = 0x8,
+	WEAPONTYPE_GRENADE = 0x9,
+	WEAPONTYPE_EQUIPMENT = 0xa,
+	WEAPONTYPE_STACKABLEITEM = 0xb,
+	WEAPONTYPE_FISTS = 0xc,
+	WEAPONTYPE_BREACHCHARGE = 0xd,
+	WEAPONTYPE_BUMPMINE = 0xe,
+	WEAPONTYPE_TABLET = 0xf,
+	WEAPONTYPE_MELEE = 0x10,
+	WEAPONTYPE_SHIELD = 0x11,
+	WEAPONTYPE_ZONE_REPULSOR = 0x12,
+	WEAPONTYPE_UNKNOWN = 0x13,
+};
+
+enum Hitbox_t : std::uint32_t
+{
+	HITBOX_HEAD = 0,
+	HITBOX_NECK,
+	HITBOX_PELVIS,
+	HITBOX_STOMACH,
+	HITBOX_LOWER_CHEST,
+	HITBOX_CHEST,
+	HITBOX_UPPER_CHEST,
+	HITBOX_RIGHT_THIGH,
+	HITBOX_LEFT_THIGH,
+	HITBOX_RIGHT_CALF,
+	HITBOX_LEFT_CALF,
+	HITBOX_RIGHT_FOOT,
+	HITBOX_LEFT_FOOT,
+	HITBOX_RIGHT_HAND,
+	HITBOX_LEFT_HAND,
+	HITBOX_RIGHT_UPPER_ARM,
+	HITBOX_RIGHT_FOREARM,
+	HITBOX_LEFT_UPPER_ARM,
+	HITBOX_LEFT_FOREARM,
+	HITBOX_MAX
+};
+
+enum EBones : unsigned long
+{
+	PELVIS = 1,
+	STOMACH = 2,
+	SPINE = 4,
+	UPPERCHEST,
+	NECK,
+	HEAD,
+	LEFTSHOULDER = 9,
+	LEFTELBOW = 10,
+	LEFTARM = 11,
+	RIGHTSHOULDER = 13,
+	RIGHTELBOW = 14,
+	RIGHTARM = 15,
+	LEFTTHIGH = 20,
+	LEFTKNEE = 21,
+	LEFTLEG = 22,
+	LEFTFOOT = 23,
+	RIGHTTHIGH = 17,
+	RIGHTKNEE = 18,
+	RIGHTLEG = 19,
+	RIGHTFOOT = 20
+};

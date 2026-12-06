@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="core">
+      <UniqueIdentifier>{4E40957C-3A77-960D-E363-7C10CF79120F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="dependencies">
+      <UniqueIdentifier>{8CAD9F58-7810-2FFD-2196-67B30DD8FA7F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="dependencies\imgui">
+      <UniqueIdentifier>{F6B312BD-E297-D312-4BF8-CD6537FBBD94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="dependencies\minhook">
+      <UniqueIdentifier>{D08C9B77-BC1B-2541-653A-393C51A835E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="dependencies\minhook\hde">
+      <UniqueIdentifier>{500251C1-3C27-A041-6572-85D151F69E5F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features">
+      <UniqueIdentifier>{04AE61E7-F07A-BCF2-1994-AA9A05C0F180}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\misc">
+      <UniqueIdentifier>{5F23839A-CBE3-FED0-941E-484E009E43AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\visuals">
+      <UniqueIdentifier>{9A07E0F7-8600-FF49-AF32-E4CE9B8ADE55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources">
+      <UniqueIdentifier>{202B5BA7-8C95-0F1E-D5D3-C0C3417DED72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sdk">
+      <UniqueIdentifier>{67A9880B-D3B2-887C-5C2E-9F7CC836947C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sdk\datatypes">
+      <UniqueIdentifier>{85931A81-F153-96B7-BA8E-DF34260EDB93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sdk\interfaces">
+      <UniqueIdentifier>{7A23D2D0-66F1-C5D6-4F85-36FD3BF2A13B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utilities">
+      <UniqueIdentifier>{212A0ED3-8D94-C249-D6D2-73EF427CA09E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\legitbot">
+      <UniqueIdentifier>{a0df371b-f244-4c53-b08d-762a0f9b6b0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\prediction">
+      <UniqueIdentifier>{2823e00a-4910-43a2-b626-2039feb3cacb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="dependencies\google protobuf">
+      <UniqueIdentifier>{35f03dee-155e-48de-9635-8a44eda3296b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\dependencies\imgui\imconfig.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imgui.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imgui_freetype.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imgui_impl_dx11.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imgui_impl_win32.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imgui_internal.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imstb_rectpack.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imstb_textedit.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui\imstb_truetype.h">
+      <Filter>dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\imgui_notify.h">
+      <Filter>dependencies</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\json.hpp">
+      <Filter>dependencies</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\buffer.h">
+      <Filter>dependencies\minhook</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\hde\hde32.h">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\hde\hde64.h">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\hde\pstdint.h">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\hde\table32.h">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\hde\table64.h">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\minhook.h">
+      <Filter>dependencies\minhook</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\minhook\trampoline.h">
+      <Filter>dependencies\minhook</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\stb_image.h">
+      <Filter>dependencies</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\stb_sprintf.h">
+      <Filter>dependencies</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dependencies\xorstr.h">
+      <Filter>dependencies</Filter>
+    </ClInclude>
+    <ClInclude Include="common.h" />
+    <ClInclude Include="core.h" />
+    <ClInclude Include="core\config.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\convars.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hooks.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\interfaces.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\menu.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\schema.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\sdk.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\const.h">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\color.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\keyvalue3.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\matrix.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\qangle.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\quaternion.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\stronghandle.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\transform.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\usercmd.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlfixedmemory.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utllinkedlist.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlmap.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlmemory.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlrbtree.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlstring.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlthash.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlvector.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\vector.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\viewsetup.h">
+      <Filter>sdk\datatypes</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\entity.h">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\entity_handle.h">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\ccsgoinput.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\cgameentitysystem.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\idebugoverlay.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\iengineclient.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\ienginecvar.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\igameresourceservice.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\iglobalvars.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\iinputsystem.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\imaterialsystem.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\imemalloc.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\inetworkclientservice.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\iresourcesystem.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\ischemasystem.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\iswapchaindx11.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\iviewrender.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\vdata.h">
+      <Filter>sdk</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\crt.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\detourhook.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\draw.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\fnv1a.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\inputsystem.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\log.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\math.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\memory.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities\pe64.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\datatypes\utlbuffer.h" />
+    <ClInclude Include="sdk\interfaces\ipvs.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\cgametracemanager.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\interfaces\cprediction.h">
+      <Filter>sdk\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="sdk\bypass\CL_Bypass.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\cpp_generator.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\enum.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\enum_field.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\extension.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\field.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\file.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\generator.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\helpers.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\map_field.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\message.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\message_field.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\message_layout_helper.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\names.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\options.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\padding_optimizer.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\parse_function_generator.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\primitive_field.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\service.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\string_field.h" />
+    <ClInclude Include="include\google\protobuf\compiler\cpp\unittest.h" />
+    <ClInclude Include="include\google\protobuf\compiler\annotation_test_util.h" />
+    <ClInclude Include="include\google\protobuf\compiler\code_generator.h" />
+    <ClInclude Include="include\google\protobuf\compiler\command_line_interface.h" />
+    <ClInclude Include="include\google\protobuf\compiler\importer.h" />
+    <ClInclude Include="include\google\protobuf\compiler\mock_code_generator.h" />
+    <ClInclude Include="include\google\protobuf\compiler\package_info.h" />
+    <ClInclude Include="include\google\protobuf\compiler\parser.h" />
+    <ClInclude Include="include\google\protobuf\compiler\plugin.h" />
+    <ClInclude Include="include\google\protobuf\compiler\plugin.pb.h" />
+    <ClInclude Include="include\google\protobuf\compiler\scc.h" />
+    <ClInclude Include="include\google\protobuf\compiler\subprocess.h" />
+    <ClInclude Include="include\google\protobuf\compiler\zip_writer.h" />
+    <ClInclude Include="include\google\protobuf\io\coded_stream.h" />
+    <ClInclude Include="include\google\protobuf\io\gzip_stream.h" />
+    <ClInclude Include="include\google\protobuf\io\io_win32.h" />
+    <ClInclude Include="include\google\protobuf\io\package_info.h" />
+    <ClInclude Include="include\google\protobuf\io\printer.h" />
+    <ClInclude Include="include\google\protobuf\io\strtod.h" />
+    <ClInclude Include="include\google\protobuf\io\tokenizer.h" />
+    <ClInclude Include="include\google\protobuf\io\zero_copy_stream.h" />
+    <ClInclude Include="include\google\protobuf\io\zero_copy_stream_impl.h" />
+    <ClInclude Include="include\google\protobuf\io\zero_copy_stream_impl_lite.h" />
+    <ClInclude Include="include\google\protobuf\stubs\bytestream.h" />
+    <ClInclude Include="include\google\protobuf\stubs\callback.h" />
+    <ClInclude Include="include\google\protobuf\stubs\casts.h" />
+    <ClInclude Include="include\google\protobuf\stubs\common.h" />
+    <ClInclude Include="include\google\protobuf\stubs\hash.h" />
+    <ClInclude Include="include\google\protobuf\stubs\int128.h" />
+    <ClInclude Include="include\google\protobuf\stubs\logging.h" />
+    <ClInclude Include="include\google\protobuf\stubs\macros.h" />
+    <ClInclude Include="include\google\protobuf\stubs\map_util.h" />
+    <ClInclude Include="include\google\protobuf\stubs\mathutil.h" />
+    <ClInclude Include="include\google\protobuf\stubs\mutex.h" />
+    <ClInclude Include="include\google\protobuf\stubs\once.h" />
+    <ClInclude Include="include\google\protobuf\stubs\platform_macros.h" />
+    <ClInclude Include="include\google\protobuf\stubs\port.h" />
+    <ClInclude Include="include\google\protobuf\stubs\status.h" />
+    <ClInclude Include="include\google\protobuf\stubs\status_macros.h" />
+    <ClInclude Include="include\google\protobuf\stubs\statusor.h" />
+    <ClInclude Include="include\google\protobuf\stubs\stl_util.h" />
+    <ClInclude Include="include\google\protobuf\stubs\stringpiece.h" />
+    <ClInclude Include="include\google\protobuf\stubs\stringprintf.h" />
+    <ClInclude Include="include\google\protobuf\stubs\strutil.h" />
+    <ClInclude Include="include\google\protobuf\stubs\substitute.h" />
+    <ClInclude Include="include\google\protobuf\stubs\template_util.h" />
+    <ClInclude Include="include\google\protobuf\stubs\time.h" />
+    <ClInclude Include="include\google\protobuf\testing\file.h" />
+    <ClInclude Include="include\google\protobuf\testing\googletest.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\constants.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\datapiece.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\default_value_objectwriter.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\error_listener.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\expecting_objectwriter.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\field_mask_utility.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\json_escaping.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\json_objectwriter.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\json_stream_parser.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\location_tracker.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\mock_error_listener.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\object_location_tracker.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\object_source.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\object_writer.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\proto_writer.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\protostream_objectsource.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\protostream_objectwriter.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\structured_objectwriter.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\type_info.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\type_info_test_helper.h" />
+    <ClInclude Include="include\google\protobuf\util\internal\utility.h" />
+    <ClInclude Include="include\google\protobuf\util\delimited_message_util.h" />
+    <ClInclude Include="include\google\protobuf\util\field_comparator.h" />
+    <ClInclude Include="include\google\protobuf\util\field_mask_util.h" />
+    <ClInclude Include="include\google\protobuf\util\json_util.h" />
+    <ClInclude Include="include\google\protobuf\util\message_differencer.h" />
+    <ClInclude Include="include\google\protobuf\util\package_info.h" />
+    <ClInclude Include="include\google\protobuf\util\time_util.h" />
+    <ClInclude Include="include\google\protobuf\util\type_resolver.h" />
+    <ClInclude Include="include\google\protobuf\util\type_resolver_util.h" />
+    <ClInclude Include="include\google\protobuf\any.h" />
+    <ClInclude Include="include\google\protobuf\any.pb.h" />
+    <ClInclude Include="include\google\protobuf\api.pb.h" />
+    <ClInclude Include="include\google\protobuf\arena.h" />
+    <ClInclude Include="include\google\protobuf\arena_impl.h" />
+    <ClInclude Include="include\google\protobuf\arena_test_util.h" />
+    <ClInclude Include="include\google\protobuf\arenastring.h" />
+    <ClInclude Include="include\google\protobuf\arenaz_sampler.h" />
+    <ClInclude Include="include\google\protobuf\descriptor.h" />
+    <ClInclude Include="include\google\protobuf\descriptor.pb.h" />
+    <ClInclude Include="include\google\protobuf\descriptor_database.h" />
+    <ClInclude Include="include\google\protobuf\duration.pb.h" />
+    <ClInclude Include="include\google\protobuf\dynamic_message.h" />
+    <ClInclude Include="include\google\protobuf\empty.pb.h" />
+    <ClInclude Include="include\google\protobuf\endian.h" />
+    <ClInclude Include="include\google\protobuf\explicitly_constructed.h" />
+    <ClInclude Include="include\google\protobuf\extension_set.h" />
+    <ClInclude Include="include\google\protobuf\extension_set_inl.h" />
+    <ClInclude Include="include\google\protobuf\field_access_listener.h" />
+    <ClInclude Include="include\google\protobuf\field_mask.pb.h" />
+    <ClInclude Include="include\google\protobuf\generated_enum_reflection.h" />
+    <ClInclude Include="include\google\protobuf\generated_enum_util.h" />
+    <ClInclude Include="include\google\protobuf\generated_message_bases.h" />
+    <ClInclude Include="include\google\protobuf\generated_message_reflection.h" />
+    <ClInclude Include="include\google\protobuf\generated_message_tctable_decl.h" />
+    <ClInclude Include="include\google\protobuf\generated_message_tctable_impl.h" />
+    <ClInclude Include="include\google\protobuf\generated_message_util.h" />
+    <ClInclude Include="include\google\protobuf\has_bits.h" />
+    <ClInclude Include="include\google\protobuf\implicit_weak_message.h" />
+    <ClInclude Include="include\google\protobuf\inlined_string_field.h" />
+    <ClInclude Include="include\google\protobuf\map.h" />
+    <ClInclude Include="include\google\protobuf\map_entry.h" />
+    <ClInclude Include="include\google\protobuf\map_entry_lite.h" />
+    <ClInclude Include="include\google\protobuf\map_field.h" />
+    <ClInclude Include="include\google\protobuf\map_field_inl.h" />
+    <ClInclude Include="include\google\protobuf\map_field_lite.h" />
+    <ClInclude Include="include\google\protobuf\map_lite_test_util.h" />
+    <ClInclude Include="include\google\protobuf\map_test_util.h" />
+    <ClInclude Include="include\google\protobuf\map_test_util_impl.h" />
+    <ClInclude Include="include\google\protobuf\map_type_handler.h" />
+    <ClInclude Include="include\google\protobuf\message.h" />
+    <ClInclude Include="include\google\protobuf\message_lite.h" />
+    <ClInclude Include="include\google\protobuf\metadata.h" />
+    <ClInclude Include="include\google\protobuf\metadata_lite.h" />
+    <ClInclude Include="include\google\protobuf\package_info.h" />
+    <ClInclude Include="include\google\protobuf\parse_context.h" />
+    <ClInclude Include="include\google\protobuf\port.h" />
+    <ClInclude Include="include\google\protobuf\reflection.h" />
+    <ClInclude Include="include\google\protobuf\reflection_internal.h" />
+    <ClInclude Include="include\google\protobuf\reflection_ops.h" />
+    <ClInclude Include="include\google\protobuf\reflection_tester.h" />
+    <ClInclude Include="include\google\protobuf\repeated_field.h" />
+    <ClInclude Include="include\google\protobuf\repeated_ptr_field.h" />
+    <ClInclude Include="include\google\protobuf\service.h" />
+    <ClInclude Include="include\google\protobuf\source_context.pb.h" />
+    <ClInclude Include="include\google\protobuf\string_member_robber.h" />
+    <ClInclude Include="include\google\protobuf\struct.pb.h" />
+    <ClInclude Include="include\google\protobuf\test_util.h" />
+    <ClInclude Include="include\google\protobuf\test_util_lite.h" />
+    <ClInclude Include="include\google\protobuf\test_util2.h" />
+    <ClInclude Include="include\google\protobuf\text_format.h" />
+    <ClInclude Include="include\google\protobuf\timestamp.pb.h" />
+    <ClInclude Include="include\google\protobuf\type.pb.h" />
+    <ClInclude Include="include\google\protobuf\unknown_field_set.h" />
+    <ClInclude Include="include\google\protobuf\wire_format.h" />
+    <ClInclude Include="include\google\protobuf\wire_format_lite.h" />
+    <ClInclude Include="include\google\protobuf\wrappers.pb.h" />
+    <ClInclude Include="sdk\bypass\Base64.h" />
+    <ClInclude Include="utilities\ida.h" />
+    <ClInclude Include="sdk\datatypes\cthreadspinrwlock.h" />
+    <ClInclude Include="utilities\structures.h" />
+    <ClInclude Include="sdk\interfaces\ieconitemsystem.h" />
+    <ClInclude Include="sdk\interfaces\ilocalize.h" />
+    <ClInclude Include="sdk\interfaces\ifilesystem.h" />
+    <ClInclude Include="sdk\interfaces\ientitysystem.h" />
+    <ClInclude Include="sdk\interfaces\igameparticles.h" />
+    <ClInclude Include="sdk\interfaces\igamerules.h" />
+    <ClInclude Include="sdk\datatypes\bufferstring.h" />
+    <ClInclude Include="utilities\mathematica.h" />
+    <ClInclude Include="sdk\entitycache\EntityCache.h" />
+    <ClInclude Include="..\dependencies\imgui\imgui_stdlib.h" />
+    <ClInclude Include="sdk\interfaces\inetworkstring.h" />
+    <ClInclude Include="sdk\interfaces\ipanorama.h" />
+    <ClInclude Include="sdk\interfaces\igameevent.h" />
+    <ClInclude Include="sdk\datatypes\timestamp.h" />
+    <ClInclude Include="utilities\notify.h" />
+    <ClInclude Include="sdk\interfaces\iscenesystem.h" />
+    <ClInclude Include="features\aimbot\aim.h" />
+    <ClInclude Include="features\custom_prediction\c_prediction.h" />
+    <ClInclude Include="features\misc\misc.h" />
+    <ClInclude Include="features\movement\movement.h" />
+    <ClInclude Include="features\prediction\prediction.h" />
+    <ClInclude Include="features\skinchanger\agent_changer\agent_changer.h" />
+    <ClInclude Include="features\skinchanger\glove_changer\glove_changer.h" />
+    <ClInclude Include="features\skinchanger\shared\data.h" />
+    <ClInclude Include="features\skinchanger\shared\econ_item_attribute_manager.h" />
+    <ClInclude Include="features\skinchanger\shared\Item_schema.h" />
+    <ClInclude Include="features\skinchanger\shared\shared.h" />
+    <ClInclude Include="features\skinchanger\skinchanger\skinchanger.h" />
+    <ClInclude Include="features\visuals\chams\chams.h" />
+    <ClInclude Include="features\visuals\chams\materials.h" />
+    <ClInclude Include="features\visuals\overlay\overlay.h" />
+    <ClInclude Include="features\visuals\world_visuals\skyboxes.h" />
+    <ClInclude Include="features\visuals\world_visuals\world_particle.h" />
+    <ClInclude Include="features\visuals\world_visuals\world_visuals.h" />
+    <ClInclude Include="features\visuals\visuals.h" />
+    <ClInclude Include="features\CRC.h" />
+    <ClInclude Include="features\features.h" />
+    <ClInclude Include="features\visuals\world_visuals\particle_manager\particle_manager.h" />
+    <ClInclude Include="core\data_center_list.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\base_gcmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\c_peer2peer_netmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\clientmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\connectionless_netmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\cs_gameevents.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\cs_prediction_events.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\cs_usercmd.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\cstrike15_gcmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\cstrike15_usermessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\demo.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\econ_gcmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\engine_gcmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\enums_clientserver.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\fatdemo.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\gameevents.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\gcsdk_gcmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\gcsystemmsgs.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\netmessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\network_connection.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\networkbasetypes.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\networksystem_protomessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\prediction_events.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\source2_steam_stats.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steamdatagram_messages_auth.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steamdatagram_messages_sdr.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_cloud.steamworkssdk.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_gamenetworkingui.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_gc.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_helprequest.steamworkssdk.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_oauth.steamworkssdk.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_player.steamworkssdk.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_publishedfile.steamworkssdk.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steammessages_unified_base.steamworkssdk.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steamnetworkingsockets_messages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steamnetworkingsockets_messages_certs.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\steamnetworkingsockets_messages_udp.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\te.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\uifontfile_format.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\usercmd.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\usermessages.pb.h" />
+    <ClInclude Include="sdk\bypass\Protobuf\valveextensions.pb.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\dependencies\imgui\imgui.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_demo.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_draw.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_freetype.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_impl_dx11.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_impl_win32.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_tables.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\imgui\imgui_widgets.cpp">
+      <Filter>dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\minhook\buffer.c">
+      <Filter>dependencies\minhook</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\minhook\hde\hde32.c">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\minhook\hde\hde64.c">
+      <Filter>dependencies\minhook\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\minhook\hook.c">
+      <Filter>dependencies\minhook</Filter>
+    </ClCompile>
+    <ClCompile Include="..\dependencies\minhook\trampoline.c">
+      <Filter>dependencies\minhook</Filter>
+    </ClCompile>
+    <ClCompile Include="core.cpp" />
+    <ClCompile Include="core\config.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\convars.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\hooks.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\interfaces.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\menu.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\schema.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\sdk.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="sdk\datatypes\matrix.cpp">
+      <Filter>sdk\datatypes</Filter>
+    </ClCompile>
+    <ClCompile Include="sdk\datatypes\qangle.cpp">
+      <Filter>sdk\datatypes</Filter>
+    </ClCompile>
+    <ClCompile Include="sdk\datatypes\vector.cpp">
+      <Filter>sdk\datatypes</Filter>
+    </ClCompile>
+    <ClCompile Include="sdk\entity.cpp">
+      <Filter>sdk</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities\draw.cpp">
+      <Filter>utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities\inputsystem.cpp">
+      <Filter>utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities\log.cpp">
+      <Filter>utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities\math.cpp">
+      <Filter>utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities\memory.cpp">
+      <Filter>utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="sdk\datatypes\keyvalues3.cpp" />
+    <ClCompile Include="sdk\interfaces\cgametracemanager.cpp">
+      <Filter>sdk\interfaces</Filter>
+    </ClCompile>
+    <ClCompile Include="sdk\datatypes\usercmd.cpp" />
+    <ClCompile Include="sdk\bypass\CL_Bypass.cpp" />
+    <ClCompile Include="sdk\entity_handle.cpp" />
+    <ClCompile Include="sdk\datatypes\color.cpp" />
+    <ClCompile Include="utilities\structures.cpp" />
+    <ClCompile Include="sdk\datatypes\bufferstring.cpp" />
+    <ClCompile Include="sdk\entitycache\EntityCache.cpp" />
+    <ClCompile Include="..\dependencies\imgui\imgui_stdlib.cpp" />
+    <ClCompile Include="utilities\notify.cpp" />
+    <ClCompile Include="features\aimbot\aim.cpp" />
+    <ClCompile Include="features\custom_prediction\c_prediction.cpp" />
+    <ClCompile Include="features\misc\misc.cpp" />
+    <ClCompile Include="features\movement\movement.cpp" />
+    <ClCompile Include="features\prediction\prediction.cpp" />
+    <ClCompile Include="features\skinchanger\agent_changer\agent_changer.cpp" />
+    <ClCompile Include="features\skinchanger\glove_changer\glove_changer.cpp" />
+    <ClCompile Include="features\skinchanger\shared\econ_item_attribute_manager.cpp" />
+    <ClCompile Include="features\skinchanger\shared\Item_schema.cpp" />
+    <ClCompile Include="features\skinchanger\shared\shared.cpp" />
+    <ClCompile Include="features\skinchanger\skinchanger\skinchanger.cpp" />
+    <ClCompile Include="features\visuals\chams\chams.cpp" />
+    <ClCompile Include="features\visuals\overlay\indicators.cpp" />
+    <ClCompile Include="features\visuals\overlay\overlay.cpp" />
+    <ClCompile Include="features\visuals\world_visuals\world_visuals.cpp" />
+    <ClCompile Include="features\visuals\visuals.cpp" />
+    <ClCompile Include="features\features.cpp" />
+    <ClCompile Include="features\visuals\world_visuals\particle_manager\particle_manager.cpp" />
+    <ClCompile Include="sdk\bypass\Protobuf\base_gcmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\c_peer2peer_netmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\clientmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\connectionless_netmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\cs_gameevents.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\cs_prediction_events.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\cs_usercmd.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\cstrike15_gcmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\cstrike15_usermessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\demo.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\econ_gcmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\engine_gcmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\enums_clientserver.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\fatdemo.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\gameevents.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\gcsdk_gcmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\gcsystemmsgs.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\netmessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\network_connection.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\networkbasetypes.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\networksystem_protomessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\prediction_events.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\source2_steam_stats.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steamdatagram_messages_auth.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steamdatagram_messages_sdr.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_cloud.steamworkssdk.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_gamenetworkingui.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_gc.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_helprequest.steamworkssdk.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_oauth.steamworkssdk.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_player.steamworkssdk.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_publishedfile.steamworkssdk.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steammessages_unified_base.steamworkssdk.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steamnetworkingsockets_messages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steamnetworkingsockets_messages_certs.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\steamnetworkingsockets_messages_udp.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\te.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\uifontfile_format.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\usercmd.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\usermessages.pb.cc" />
+    <ClCompile Include="sdk\bypass\Protobuf\valveextensions.pb.cc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="include\google\protobuf\compiler\cpp\unittest.inc" />
+    <None Include="include\google\protobuf\map_test.inc" />
+    <None Include="include\google\protobuf\map_test_util.inc" />
+    <None Include="include\google\protobuf\message_unittest.inc" />
+    <None Include="include\google\protobuf\port_def.inc" />
+    <None Include="include\google\protobuf\port_undef.inc" />
+    <None Include="include\google\protobuf\proto3_lite_unittest.inc" />
+    <None Include="include\google\protobuf\test_util.inc" />
+    <None Include="include\google\protobuf\wire_format_unittest.inc" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,56 @@
+#pragma once
+// used: std::string
+#include <string>
+
+// used: xor
+#include "../common.h"
+
+static const std::string data_center_list[] = {
+	CS_XOR("pekm"),
+	CS_XOR("pekt"),
+	CS_XOR("peku"),
+	CS_XOR("ctum"),
+	CS_XOR("ctut"),
+	CS_XOR("ctuu"),
+	CS_XOR("pvgm"),
+	CS_XOR("pvgt"),
+	CS_XOR("pvgu"),
+	CS_XOR("ams"),
+	CS_XOR("atl"),
+	CS_XOR("eze"),
+	CS_XOR("ctu"),
+	CS_XOR("maa2"),
+	CS_XOR("ord"),
+	CS_XOR("dfw"),
+	CS_XOR("dxb"),
+	CS_XOR("fra"),
+	CS_XOR("tgd"),
+	CS_XOR("hel"),
+	CS_XOR("hkg"),
+	CS_XOR("jnb"),
+	CS_XOR("lim"),
+	CS_XOR("lhr"),
+	CS_XOR("lax"),
+	CS_XOR("mad"),
+	CS_XOR("bom2"),
+	CS_XOR("par"),
+	CS_XOR("scl"),
+	CS_XOR("gru"),
+	CS_XOR("sea"),
+	CS_XOR("seo"),
+	CS_XOR("sgp"),
+	CS_XOR("iad"),
+	CS_XOR("sto2"),
+	CS_XOR("sto"),
+	CS_XOR("syd"),
+	CS_XOR("tgdm"),
+	CS_XOR("tgdt"),
+	CS_XOR("tgdu"),
+	CS_XOR("tyo"),
+	CS_XOR("vie"),
+	CS_XOR("waw"),
+	CS_XOR("eat"),
+	CS_XOR("fsn"),
+	CS_XOR("pek"),
+	CS_XOR("pvg")
+};
